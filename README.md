@@ -88,8 +88,8 @@ flowchart LR
 <div align="center">
 
 <!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=a-ghandour&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/> -->
-<img src="https://streak-stats.demolab.com/?user=a-ghandour&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-ghandour&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="180" src="https://streak-stats.demolab.com/?user=a-ghandour&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-ghandour&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 <br/>
 
