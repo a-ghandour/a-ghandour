@@ -1,10 +1,7 @@
 ![](https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/refs/heads/master/images/welcome.png)
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=9CC2FF&center=true&vCenter=true&width=700&lines=Turning+raw+data+into+something+useful;Building+pipelines%2C+breaking+things%2C+fixing+them;%22Common+passed+on+this+beat+I+made+it+to+a+jam%22" alt="Typing animation"/>
-<!-- <br/> -->
 </div>
-
----
 
 ## 
 <div>
