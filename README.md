@@ -61,11 +61,11 @@ flowchart LR
 
 <img height="165" src="https://streak-stats.demolab.com/?user=a-ghandour&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-ghandour&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="165" width="100%" src="https://github-readme-stats.vercel.app/api?username=a-ghandour&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 
 <br/>
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=a-ghandour&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/> -->
 
-<img height="165" width="100%" src="https://github-readme-stats.vercel.app/api?username=a-ghandour&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 
 </div>
 
