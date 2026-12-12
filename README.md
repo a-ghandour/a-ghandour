@@ -6,11 +6,6 @@
 
 <br/>
 
-<a href="https://github.com/a-ghandour">
-  <img src="https://img.shields.io/badge/GitHub-a--ghandour-182B49?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub username"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=a-ghandour&style=for-the-badge&color=263B63&label=VISITORS" alt="Profile views"/>
-
 </div>
 
 ---
